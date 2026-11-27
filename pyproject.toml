@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radix-mula"
+version = "1.0.0"
+description = "DNS and email-security recon (SPF/DMARC/DKIM/MTA-STS) with a hand-written DNS client"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sushanth Kasturi" }]
+keywords = ["dns", "spf", "dmarc", "dkim", "mta-sts", "email", "security"]
+
+[project.scripts]
+radix-mula = "radix_mula.__main__:main"
+
+[tool.setuptools]
+packages = ["radix_mula"]
