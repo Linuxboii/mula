@@ -1,12 +1,12 @@
-# radix-mula
+# mula
 
 DNS lookups and a graded email-security report, built on a DNS client written from scratch.
 
 ## The name
 
-*radix* is Latin for "root". *mūla* (मूल) is Sanskrit for "root" or "foundation".
+*mūla* (मूल) is Sanskrit for "root" or "foundation".
 DNS is the root of nearly everything on the internet, and email trust (SPF,
-DMARC, DKIM, MTA-STS) is all rooted in DNS records. radix-mula digs at the root.
+DMARC, DKIM, MTA-STS) is all rooted in DNS records. mula digs at the root.
 
 ## Features
 
@@ -29,15 +29,15 @@ DMARC, DKIM, MTA-STS) is all rooted in DNS records. radix-mula digs at the root.
 Requires Python 3.10+.
 
 ```sh
-git clone https://github.com/Linuxboii/radix-mula
-cd radix-mula
-pip install .            # installs the `radix-mula` command
+git clone https://github.com/Linuxboii/mula
+cd mula
+pip install .            # installs the `mula` command
 ```
 
 Or run from source:
 
 ```sh
-python -m radix_mula --help
+python -m mula --help
 ```
 
 ## Usage
@@ -45,7 +45,7 @@ python -m radix_mula --help
 ### DNS records
 
 ```
-$ radix-mula dns example.com -t A -t AAAA -t MX -t NS -t SOA -t CAA
+$ mula dns example.com -t A -t AAAA -t MX -t NS -t SOA -t CAA
 
 example.com  (resolver 1.1.1.1)
 
@@ -67,7 +67,7 @@ different recursive resolver (default `1.1.1.1`).
 ### Email-security report
 
 ```
-$ radix-mula email google.com
+$ mula email google.com
 
 google.com  email security grade: C  (78/100)
 
@@ -82,7 +82,7 @@ google.com  email security grade: C  (78/100)
 You can probe your own DKIM selectors:
 
 ```
-$ radix-mula email yourdomain.com --selector mysel2024 --selector backup
+$ mula email yourdomain.com --selector mysel2024 --selector backup
 ```
 
 ### Scoring

@@ -1,4 +1,4 @@
-"""Command-line interface for radix-mula."""
+"""Command-line interface for mula."""
 
 from __future__ import annotations
 
@@ -110,7 +110,7 @@ def cmd_email(args) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        prog="radix-mula",
+        prog="mula",
         description="DNS lookups and email-security (SPF/DMARC/DKIM/MTA-STS) recon.",
         epilog="Use only against domains you own or are authorized to assess.",
     )

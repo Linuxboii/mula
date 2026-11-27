@@ -1,7 +1,7 @@
 import struct
 import unittest
 
-from radix_mula.dnsclient import (
+from mula.dnsclient import (
     DNSError,
     build_query,
     decode_name,

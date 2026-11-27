@@ -1,7 +1,7 @@
 import unittest
 
-from radix_mula.dnsclient import Message, ResourceRecord
-from radix_mula.emailsec import (
+from mula.dnsclient import Message, ResourceRecord
+from mula.emailsec import (
     check_dkim,
     check_dmarc,
     check_mta_sts,
